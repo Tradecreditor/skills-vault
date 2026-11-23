@@ -38,3 +38,5 @@ Jeff 嘅工作環境以香港廣東話為主，呢個模型係少數針對香港
 - URL: https://github.com/joe2643/qwen3-asr-cantonese-hk
 - Created: 2026-11-10
 - Reader: raw.githubusercontent.com README + Jina Reader (GitHub API JSON)
+
+## Related
