@@ -237,3 +237,11 @@
 ## [2026-11-16] lint | 2026-W47 | outputs/health/2026-W47
 
 ## [2026-11-21] star | koelony/qwen3-asr-cantonese-hk (rename of joe2643/qwen3-asr-cantonese-hk) | stars/joe2643--qwen3-asr-cantonese-hk
+
+## [2026-11-23] capture | BaaRai/ARTEX — self-hosted multi-agent autonomous penetration testing | 20261123-artex-autonomous-pentest-multi-agent
+
+## [2026-11-23] capture | elementalsouls/Claude-BugHunter — Claude Code bug-bounty skill bundle | 20261123-claude-bughunter-bug-bounty-skill-bundle
+
+## [2026-11-23] capture | erkamyaman/rust-anything — agent-driven Rust rewrite with recorded proof | 20261123-rust-anything-agent-rust-rewrite-with-proof
+
+## [2026-11-23] hot-list | 2026-W47 | hot-list/2026-W47
