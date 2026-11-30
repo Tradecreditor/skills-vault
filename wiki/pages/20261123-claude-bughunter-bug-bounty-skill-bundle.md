@@ -44,3 +44,6 @@ claude-bughunter 係一套裝落 Claude Code 嘅 skill 套裝，目標係令 Cla
 
 - [[hot-list/2026-W47]]
 - [[pages/20261123-artex-autonomous-pentest-multi-agent]]: the other offensive-security winner this week
+
+## Notes
+- also trending 2026-W48 (29,094 stars on 2026-11-30, +10,623 since 2026-11-23; GitHub search API; dedupe "update" entry, gain >= 10,000) — [[hot-list/2026-W48]]

@@ -1,15 +1,17 @@
 # Hot — read me first
 
 ## 本週熱門榜
-`2026-W47`，完整報告見 [[hot-list/2026-W47|hot-list/2026-W47]]（今個星期冇 item 過到 X / Threads 門檻，社交規則未達成；三個都係 GitHub 單平台，同分以實測增長排序）：
+`2026-W48`，完整報告見 [[hot-list/2026-W48|hot-list/2026-W48]]（社交規則達成：Obsidian connectors 嗰條 X post 過晒三個門檻；另外兩個係 GitHub 單平台，同分以實測增長排序）：
 
-- **[[pages/20261123-artex-autonomous-pentest-multi-agent|ARTEX]]**（BaaRai）— 自架多 agent 自動滲透測試平台，每個發現都綁住證據流量，只限授權目標。一星期 +12,517 stars（總數 16,666），heat 0.80。
-- **[[pages/20261123-claude-bughunter-bug-bounty-skill-bundle|Claude-BugHunter]]**（elementalsouls）— Claude Code bug bounty / 紅隊 skill 套裝（83 個 skill、15 個指令）。一星期 +11,654 stars（總數 18,471），heat 0.80。
-- **[[pages/20261123-rust-anything-agent-rust-rewrite-with-proof|rust-anything]]**（erkamyaman）— 叫 coding agent 逐塊改寫成 Rust，每塊同原本行為嘅錄音對得上先啟用；自帶 MCP + skill。2026-11-16 先開，一星期 8,222 stars，heat 0.80。
+- **[[pages/20261130-unslop-de-slop-vibecoded-ui-skill|unslop]]**（heydamir）— Claude Code / Codex / Antigravity skill，將 AI 味嘅 vibecoded 介面逐輪改成有性格嘅設計。總數 23,714 stars，一星期 +3,253，heat 0.80。
+- **[[pages/20261130-lemo-opuscar-film-styles-in-code|Lemo-Opuscar]]**（lemomo-ai）— 99 種影片風格嘅 Claude Code plugin，agent 用純 code 導演、作曲、配音、剪片。總數 22,967 stars，一星期 +2,934，heat 0.80。
+- **[[pages/20260918-obsidian-skills|Obsidian 官方 agent connectors / obsidian-skills]]**（@obsdmd）— Obsidian 推出俾所有 agent 用嘅官方 connectors，背後係開源 obsidian-skills。X post 19,274 likes / 1,630 reposts / 162 萬 views，heat 0.70。
 
-你貼嘅 link 有一個合資格：[[pages/20261003-matt-pocock-skills-repo-agent-skills|mattpocock/skills]]（一星期 +5,376 stars，heat 0.72），未入三甲，已喺頁面加 Notes。
+你貼嘅 link 有兩個合資格：[[pages/20260918-obsidian-skills|obsidian-skills]]（第三名，X 門檻）同 [[pages/20261003-matt-pocock-skills-repo-agent-skills|mattpocock/skills]]（一星期 +5,037 stars，heat 0.67，未入三甲）；兩頁都加咗 Notes。
 
 ## 最近 20 項
+- 2026-11-30 · repo · [[pages/20261130-unslop-de-slop-vibecoded-ui-skill|heydamir/unslop — 將 AI 味介面改成有設計感嘅 skill]]
+- 2026-11-30 · repo · [[pages/20261130-lemo-opuscar-film-styles-in-code|lemomo-ai/lemo-opuscar — 99 種純 code 影片風格 Claude Code plugin]]
 - 2026-11-23 · repo · [[pages/20261123-artex-autonomous-pentest-multi-agent|BaaRai/ARTEX — 自架多 agent 自動滲透測試平台]]
 - 2026-11-23 · repo · [[pages/20261123-claude-bughunter-bug-bounty-skill-bundle|elementalsouls/Claude-BugHunter — Claude Code bug bounty skill 套裝]]
 - 2026-11-23 · repo · [[pages/20261123-rust-anything-agent-rust-rewrite-with-proof|erkamyaman/rust-anything — agent 逐塊改寫 Rust 並逐 case 驗證]]
@@ -28,5 +30,3 @@
 - 2026-11-02 · post · [[pages/20261102-benji-taylor-stageshow-faux-ui-skill|Benji Taylor：Stageshow 假 UI skill]]
 - 2026-10-28 · post · [[pages/20261028-moli-rust-browser-for-ai-agents|Moli：專為 AI 代理而設的 Rust 瀏覽器]]
 - 2026-10-26 · repo · [[pages/20261026-deepseek-harness-everything-is-a-plugin|deepseek-ai/deepseek-harness — DeepSeek Harness agent harness]]
-- 2026-10-26 · repo · [[pages/20261026-xerj-local-search-engine-mcp-for-agents|xerj-org/xerj — local search engine and MCP server for agents]]
-- 2026-10-26 · repo · [[pages/20261026-impeccable-design-skill-for-coding-agents|pbakaus/impeccable — design skill for coding agents]]

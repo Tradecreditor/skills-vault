@@ -44,3 +44,6 @@ Orca 係 Stably（YC 投資）出嘅開源 ADE（Agent Development Environment�
 - [[hot-list/2026-W42]]
 - [[pages/20261005-herdr-claude-code-codex-side-by-side]]: terminal panes for Claude Code and Codex side by side; Orca does the same in a desktop app with worktrees
 - [[pages/20261005-openrig-persistent-claude-code-codex-agent-team]]: another way to keep a Claude Code + Codex team running
+
+## Notes
+- also trending 2026-W48 (146,040 stars on 2026-11-30, +12,495 since 2026-11-23; GitHub search API; also on the Trendshift list; dedupe "update" entry, gain >= 10,000) — [[hot-list/2026-W48]]

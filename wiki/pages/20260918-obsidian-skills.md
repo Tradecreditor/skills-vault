@@ -75,3 +75,6 @@ needs_manual_text: false
 - [[20260904-jackywine-obsidian-2026|2026 我的 Obsidian 完整分享]] — Jackywine 文中討論嘅 Kepano「乾淨庫 vs. 髒庫」哲學，就係呢個 repo 作者本人嘅立場。
 - [[../stars/vercel-labs--skills|skills]] — 同一個 Agent Skills 生態嘅安裝/分發標準（`npx skills add`），呢個 repo 本身都可以透過佢嚟裝。
 - [[../stars/Leonxlnx--taste-skill|taste-skill]] — 同樣係一套可攜式 Agent Skills 集合，兩者都示範點樣將專門知識包裝成 skill 俾唔同 agent 共用。
+
+## Notes
+- also trending 2026-W48 — **winner 3** (pasted link, X gate). @obsdmd announced "Obsidian now has official connectors for every agent" on 2026-11-25 ([post](https://x.com/obsdmd/status/2125700941156651151): 19,274 likes / 1,630 reposts / 1,620,698 views via fxtwitter on 2026-11-30); the connectors are built on this repo's skills, now at `obsidianmd/obsidian-skills` (moved from `kepano/`): 55,152 stars / 3,921 forks on 2026-11-30 (no 7-day baseline; snapshot entry written). Rank heat 0.35 x min(2, 19,274 / 2,000) = 0.70. Help page: https://obsidian.md/help/connectors — [[hot-list/2026-W48]]
