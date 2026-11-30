@@ -253,3 +253,4 @@
 ## [2026-11-30] capture | lemomo-ai/lemo-opuscar — 99 film styles rendered in code by a coding agent | 20261130-lemo-opuscar-film-styles-in-code
 
 ## [2026-11-30] hot-list | 2026-W48 | hot-list/2026-W48
+## [2026-11-30] lint | 2026-W49 | outputs/health/2026-W49
