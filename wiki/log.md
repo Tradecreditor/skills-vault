@@ -258,3 +258,4 @@
 ## [2026-12-07] capture | wrong-nebula/forma — pure-Rust headless 3D modeling engine for AI agents | 20261207-forma-headless-3d-modeling-for-agents
 ## [2026-12-07] capture | NandhaKishorM/laya — local typed-decision engine with a Jev-compatible server | 20261207-laya-typed-decision-engine
 ## [2026-12-07] hot-list | 2026-W49 | hot-list/2026-W49
+## [2026-12-07] lint | 2026-W50 | outputs/health/2026-W50
