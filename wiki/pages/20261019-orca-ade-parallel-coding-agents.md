@@ -47,3 +47,4 @@ Orca 係 Stably（YC 投資）出嘅開源 ADE（Agent Development Environment�
 
 ## Notes
 - also trending 2026-W48 (146,040 stars on 2026-11-30, +12,495 since 2026-11-23; GitHub search API; also on the Trendshift list; dedupe "update" entry, gain >= 10,000) — [[hot-list/2026-W48]]
+- also trending 2026-W49 (161,685 stars on 2026-12-07, +15,645 since 2026-11-30; GitHub search API; dedupe "update" entry, gain >= 10,000) — [[hot-list/2026-W49]]

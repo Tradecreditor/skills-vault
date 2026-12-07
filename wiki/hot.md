@@ -1,15 +1,18 @@
 # Hot — read me first
 
 ## 本週熱門榜
-`2026-W48`，完整報告見 [[hot-list/2026-W48|hot-list/2026-W48]]（社交規則達成：Obsidian connectors 嗰條 X post 過晒三個門檻；另外兩個係 GitHub 單平台，同分以實測增長排序）：
+`2026-W49`，完整報告見 [[hot-list/2026-W49|hot-list/2026-W49]]（社交規則達成：mcpfs 同時過咗 GitHub 同 X 門檻；另外兩個係 GitHub 單平台，同分以實測增長排序）：
 
-- **[[pages/20261130-unslop-de-slop-vibecoded-ui-skill|unslop]]**（heydamir）— Claude Code / Codex / Antigravity skill，將 AI 味嘅 vibecoded 介面逐輪改成有性格嘅設計。總數 23,714 stars，一星期 +3,253，heat 0.80。
-- **[[pages/20261130-lemo-opuscar-film-styles-in-code|Lemo-Opuscar]]**（lemomo-ai）— 99 種影片風格嘅 Claude Code plugin，agent 用純 code 導演、作曲、配音、剪片。總數 22,967 stars，一星期 +2,934，heat 0.80。
-- **[[pages/20260918-obsidian-skills|Obsidian 官方 agent connectors / obsidian-skills]]**（@obsdmd）— Obsidian 推出俾所有 agent 用嘅官方 connectors，背後係開源 obsidian-skills。X post 19,274 likes / 1,630 reposts / 162 萬 views，heat 0.70。
+- **[[pages/20261207-mcpfs-mcp-servers-as-filesystem|mcpfs]]**（openai）— 將 MCP server 掛載成唯讀檔案系統，tool 變指令、skill 變資料夾，agent 用 `ls` / `cat` 按需要搵能力。建立一星期 2,745 stars，X post 3,344 likes，heat 0.94。
+- **[[pages/20261207-forma-headless-3d-modeling-for-agents|Forma]]**（wrong-nebula）— 為 AI agent 寫嘅純 Rust 無頭 3D 建模引擎，約 1.7 MB 取代 headless Blender，有 MCP server 同 SKILL.md。建立五日 11,857 stars，heat 0.80。
+- **[[pages/20261207-laya-typed-decision-engine|Laya]]**（NandhaKishorM）— 開源本機決策引擎，一次 forward pass 俾出 choice / score / 是否 答案，`laya-serve` 同 Jev 同一個 protocol。總數 36,220 stars（一星期 +152），heat 0.80。
 
-你貼嘅 link 有兩個合資格：[[pages/20260918-obsidian-skills|obsidian-skills]]（第三名，X 門檻）同 [[pages/20261003-matt-pocock-skills-repo-agent-skills|mattpocock/skills]]（一星期 +5,037 stars，heat 0.67，未入三甲）；兩頁都加咗 Notes。
+你貼嘅 link 有兩個合資格：[[pages/20261003-matt-pocock-skills-repo-agent-skills|mattpocock/skills]]（一星期 +5,713 stars，heat 0.76）同 [[pages/20260918-obsidian-skills|obsidian-skills]]（+1,779，heat 0.47），都未入三甲；兩頁都加咗 Notes。
 
 ## 最近 20 項
+- 2026-12-07 · repo · [[pages/20261207-mcpfs-mcp-servers-as-filesystem|openai/mcpfs — 將 MCP server 掛載成檔案系統]]
+- 2026-12-07 · repo · [[pages/20261207-forma-headless-3d-modeling-for-agents|wrong-nebula/forma — 為 agent 寫嘅純 Rust 無頭 3D 建模引擎]]
+- 2026-12-07 · repo · [[pages/20261207-laya-typed-decision-engine|NandhaKishorM/laya — 本機 typed-decision 引擎（Jev 兼容）]]
 - 2026-11-30 · repo · [[pages/20261130-unslop-de-slop-vibecoded-ui-skill|heydamir/unslop — 將 AI 味介面改成有設計感嘅 skill]]
 - 2026-11-30 · repo · [[pages/20261130-lemo-opuscar-film-styles-in-code|lemomo-ai/lemo-opuscar — 99 種純 code 影片風格 Claude Code plugin]]
 - 2026-11-23 · repo · [[pages/20261123-artex-autonomous-pentest-multi-agent|BaaRai/ARTEX — 自架多 agent 自動滲透測試平台]]
@@ -27,6 +30,3 @@
 - 2026-11-09 · post · [[pages/20261109-anthropic-components-of-agent-memory-dreaming|Anthropic：agent memory 與 dreaming]]
 - 2026-11-02 · repo · [[pages/20261102-dsh-superagent-proactive-coding-agent|deepseek-ai/dsh-superagent-prototype — 主動 coding agent]]
 - 2026-11-02 · repo · [[pages/20261102-elephant-goldfish-model-spec-review-plugin|google/elephant-goldfish-model — spec 撰寫同零 context review 插件]]
-- 2026-11-02 · post · [[pages/20261102-benji-taylor-stageshow-faux-ui-skill|Benji Taylor：Stageshow 假 UI skill]]
-- 2026-10-28 · post · [[pages/20261028-moli-rust-browser-for-ai-agents|Moli：專為 AI 代理而設的 Rust 瀏覽器]]
-- 2026-10-26 · repo · [[pages/20261026-deepseek-harness-everything-is-a-plugin|deepseek-ai/deepseek-harness — DeepSeek Harness agent harness]]

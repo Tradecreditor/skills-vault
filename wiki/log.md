@@ -254,3 +254,7 @@
 
 ## [2026-11-30] hot-list | 2026-W48 | hot-list/2026-W48
 ## [2026-11-30] lint | 2026-W49 | outputs/health/2026-W49
+## [2026-12-07] capture | openai/mcpfs — mount MCP servers as a read-only filesystem | 20261207-mcpfs-mcp-servers-as-filesystem
+## [2026-12-07] capture | wrong-nebula/forma — pure-Rust headless 3D modeling engine for AI agents | 20261207-forma-headless-3d-modeling-for-agents
+## [2026-12-07] capture | NandhaKishorM/laya — local typed-decision engine with a Jev-compatible server | 20261207-laya-typed-decision-engine
+## [2026-12-07] hot-list | 2026-W49 | hot-list/2026-W49
