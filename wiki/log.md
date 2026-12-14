@@ -263,3 +263,5 @@
 ## [2026-12-14] capture | browser-use/jev-ultrafast — indexed-action browser agent on TypeSafe Jev | 20261214-jev-ultrafast-indexed-action-browser-agent
 ## [2026-12-14] capture | Unhobbling agent harnesses (@ClaudeDevs) — harness anti-patterns and audit commands | 20261214-unhobbling-agent-harnesses-claude-blog
 ## [2026-12-14] hot-list | 2026-W50 | hot-list/2026-W50
+
+## [2026-12-14] lint | 2026-W51 | outputs/health/2026-W51
