@@ -259,3 +259,7 @@
 ## [2026-12-07] capture | NandhaKishorM/laya — local typed-decision engine with a Jev-compatible server | 20261207-laya-typed-decision-engine
 ## [2026-12-07] hot-list | 2026-W49 | hot-list/2026-W49
 ## [2026-12-07] lint | 2026-W50 | outputs/health/2026-W50
+## [2026-12-14] capture | microsoft/FreeHand — agent harness that leaves the decisions to the model | 20261214-freehand-agent-harness-leaves-decisions-to-model
+## [2026-12-14] capture | browser-use/jev-ultrafast — indexed-action browser agent on TypeSafe Jev | 20261214-jev-ultrafast-indexed-action-browser-agent
+## [2026-12-14] capture | Unhobbling agent harnesses (@ClaudeDevs) — harness anti-patterns and audit commands | 20261214-unhobbling-agent-harnesses-claude-blog
+## [2026-12-14] hot-list | 2026-W50 | hot-list/2026-W50

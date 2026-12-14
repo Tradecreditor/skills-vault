@@ -1,15 +1,18 @@
 # Hot — read me first
 
 ## 本週熱門榜
-`2026-W49`，完整報告見 [[hot-list/2026-W49|hot-list/2026-W49]]（社交規則達成：mcpfs 同時過咗 GitHub 同 X 門檻；另外兩個係 GitHub 單平台，同分以實測增長排序）：
+`2026-W50`，完整報告見 [[hot-list/2026-W50|hot-list/2026-W50]]（頭兩個係 GitHub 單平台同分 0.80，以實測增長排序；第三個係本週唯一過 X 門檻嘅項目，按社交規則入選）：
 
-- **[[pages/20261207-mcpfs-mcp-servers-as-filesystem|mcpfs]]**（openai）— 將 MCP server 掛載成唯讀檔案系統，tool 變指令、skill 變資料夾，agent 用 `ls` / `cat` 按需要搵能力。建立一星期 2,745 stars，X post 3,344 likes，heat 0.94。
-- **[[pages/20261207-forma-headless-3d-modeling-for-agents|Forma]]**（wrong-nebula）— 為 AI agent 寫嘅純 Rust 無頭 3D 建模引擎，約 1.7 MB 取代 headless Blender，有 MCP server 同 SKILL.md。建立五日 11,857 stars，heat 0.80。
-- **[[pages/20261207-laya-typed-decision-engine|Laya]]**（NandhaKishorM）— 開源本機決策引擎，一次 forward pass 俾出 choice / score / 是否 答案，`laya-serve` 同 Jev 同一個 protocol。總數 36,220 stars（一星期 +152），heat 0.80。
+- **[[pages/20261214-freehand-agent-harness-leaves-decisions-to-model|Freehand]]**（microsoft）— 只俾模型一個 `bash` tool、極短 runtime 描述同自己管理 context 嘅 coding agent harness，README 話 11 個設定都係最高分兼最平。一星期 +7,385 stars（總數 11,547），heat 0.80。
+- **[[pages/20261214-jev-ultrafast-indexed-action-browser-agent|Jev Ultrafast]]**（browser-use）— 用 TypeSafe Jev 一個 request 揀操作同元素嘅 browser agent，已併入 Browser Use `ultrafast` mode。總數 25,054 stars（一星期 +170），heat 0.80。
+- **[[pages/20261214-unhobbling-agent-harnesses-claude-blog|Unhobbling agent harnesses]]**（@ClaudeDevs）— Anthropic 講 harness 反模式（驗證儀式、強制委派、過細預算等）同 `/doctor prompt-audit`、`/claude-api harness-audit`。X post 17,493 likes、455 萬 views，heat 0.70。
 
-你貼嘅 link 有兩個合資格：[[pages/20261003-matt-pocock-skills-repo-agent-skills|mattpocock/skills]]（一星期 +5,713 stars，heat 0.76）同 [[pages/20260918-obsidian-skills|obsidian-skills]]（+1,779，heat 0.47），都未入三甲；兩頁都加咗 Notes。
+你貼嘅 link 有兩個合資格：[[pages/20261003-matt-pocock-skills-repo-agent-skills|mattpocock/skills]]（一星期 +5,125 stars，heat 0.68）同 [[pages/20260918-obsidian-skills|obsidian-skills]]（+1,781，heat 0.47），都未入三甲；兩頁都加咗 Notes。
 
 ## 最近 20 項
+- 2026-12-14 · repo · [[pages/20261214-freehand-agent-harness-leaves-decisions-to-model|microsoft/FreeHand — 將決定交返俾模型嘅 coding agent harness]]
+- 2026-12-14 · repo · [[pages/20261214-jev-ultrafast-indexed-action-browser-agent|browser-use/jev-ultrafast — Jev 驅動嘅極速 browser agent]]
+- 2026-12-14 · post · [[pages/20261214-unhobbling-agent-harnesses-claude-blog|Unhobbling agent harnesses — Anthropic 講 harness 反模式同審查指令]]
 - 2026-12-07 · repo · [[pages/20261207-mcpfs-mcp-servers-as-filesystem|openai/mcpfs — 將 MCP server 掛載成檔案系統]]
 - 2026-12-07 · repo · [[pages/20261207-forma-headless-3d-modeling-for-agents|wrong-nebula/forma — 為 agent 寫嘅純 Rust 無頭 3D 建模引擎]]
 - 2026-12-07 · repo · [[pages/20261207-laya-typed-decision-engine|NandhaKishorM/laya — 本機 typed-decision 引擎（Jev 兼容）]]
@@ -27,6 +30,3 @@
 - 2026-11-10 · repo · [[stars/opensandbox-group--OpenSandbox|opensandbox-group/OpenSandbox — AI agent 沙盒執行環境]]
 - 2026-11-09 · repo · [[pages/20261109-craft-anything-rebuild-any-software-with-agents|storytold/craft-anything — 研究任何軟件再叫 agent 重建]]
 - 2026-11-09 · repo · [[pages/20261109-dsh-go-android-client-for-deepseek-harness|ccch1mneyyy/dsh-Go — DeepSeek Harness Android 客戶端]]
-- 2026-11-09 · post · [[pages/20261109-anthropic-components-of-agent-memory-dreaming|Anthropic：agent memory 與 dreaming]]
-- 2026-11-02 · repo · [[pages/20261102-dsh-superagent-proactive-coding-agent|deepseek-ai/dsh-superagent-prototype — 主動 coding agent]]
-- 2026-11-02 · repo · [[pages/20261102-elephant-goldfish-model-spec-review-plugin|google/elephant-goldfish-model — spec 撰寫同零 context review 插件]]

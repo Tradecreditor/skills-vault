@@ -42,3 +42,6 @@ Forma 係一個專為 AI agent 而寫嘅純 Rust 無頭（headless）3D 建模�
 ## Related
 
 - [[hot-list/2026-W49]]
+
+## Notes
+- also trending 2026-W50 — the repo was renamed to `wrong-nebula/sculta` (Sculta, `Sculta-Pipe`; the old name no longer resolves in GitHub search, same created date 2026-12-02 and the same headless-Blender benchmark table): 24,746 stars on 2026-12-14, +12,889 since 11,857 on 2026-12-07 (GitHub search API); dedupe "update" entry, gain >= 10,000. Licence now GPL-3.0; README describes "~1.7 MB native / ~0.8 MB WASM". Also on the Trendshift list — [[hot-list/2026-W50]]

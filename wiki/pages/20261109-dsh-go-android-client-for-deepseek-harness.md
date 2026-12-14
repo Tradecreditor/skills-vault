@@ -45,3 +45,6 @@ DSH Go 係社群開發、非官方嘅 DeepSeek Harness（dsh）Android 客戶端
 - [[pages/20261026-deepseek-harness-everything-is-a-plugin]]: the harness it runs (W43 winner)
 - [[pages/20261102-dsh-superagent-proactive-coding-agent]]: another dsh bundle (W44 winner)
 - [[20261019-dsh-our-free-model-plugin|dsh-our-free-model]] — a dsh model plugin (free model lanes) that adds models to the same harness.
+
+## Notes
+- also trending 2026-W50 (52,669 stars on 2026-12-14, +12,795 since 2026-12-07; GitHub search API; dedupe "update" entry, gain >= 10,000) — [[hot-list/2026-W50]]
