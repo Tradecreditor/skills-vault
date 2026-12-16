@@ -41,3 +41,10 @@ Token 成本係長時間 agent session 最實際嘅開支，而 caveman 唔止�
 
 ## Related
 - [[DietrichGebert--ponytail|ponytail]] — 另一個減少 coding agent 成本嘅 skill：ponytail 減代碼量，caveman 減輸入同輸出 token。
+- [[../../skills/caveman/SKILL|skill: caveman]] — the voice skill itself, copied from upstream
+- [[../../skills/saving-tokens-with-caveman/SKILL|skill: saving-tokens-with-caveman]] — how to install the full toolkit
+
+## Notes
+- 2026-12-16 — Read at commit `c5fea1e` (plugin 5.1.0). Added only the core voice skill to the vault as `skills/caveman` (draft).
+- The Claude Code plugin registers SessionStart, SubagentStart, UserPromptSubmit and SessionEnd hooks, so it turns caveman on in every session and subagent by default; `CAVEMAN_DEFAULT_MODE=manual` or `"defaultMode":"manual"` in `~/.config/caveman/config.json` stops that. A pattern search of `src/hooks/*.js` found no network calls; this was not a full audit.
+- Upstream's own benchmark (3.1.0 skill text, ten prompts, single run, output length only): 3% fewer output tokens at the median than a plain `Answer concisely.` control, which upstream calls inside the noise; ultracave 35%, megacave 9%.

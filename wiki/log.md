@@ -265,3 +265,4 @@
 ## [2026-12-14] hot-list | 2026-W50 | hot-list/2026-W50
 
 ## [2026-12-14] lint | 2026-W51 | outputs/health/2026-W51
+## [2026-12-16] recapture | JuliusBrussee/caveman | stars/JuliusBrussee--caveman
