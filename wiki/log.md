@@ -266,3 +266,4 @@
 
 ## [2026-12-14] lint | 2026-W51 | outputs/health/2026-W51
 ## [2026-12-16] recapture | JuliusBrussee/caveman | stars/JuliusBrussee--caveman
+## [2026-12-17] star | obsidianmd/obsidian-skills | pages/20260918-obsidian-skills
