@@ -9,7 +9,11 @@ metadata:
   captured_at: "2026-12-16T17:50:06Z"
   engagement: "stars=118720 forks=6906 (2026-11-10)"
   origin_type: "repo"
-  vault_status: "draft"
+  vault_status: "reviewer-approved"
+  reviewed_at: "2026-12-17T08:52:13Z"
+  reviewed_by: "routine:skill-review"
+  review_hash: "9debfb1ec849bcc2de6c75f4bc5bbc37dcaf1d3e4ba70f674677704dde00df63"
+  review_report: "outputs/skill-reviews/2026-12-17-caveman.md"
 ---
 
 # caveman
