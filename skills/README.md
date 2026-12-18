@@ -38,7 +38,7 @@ says which), `reviewer-approved` = passed the `skill-review` routine's audit, `v
 | tracking-skill-installs-in-notion | reviewer-approved | vault-operations | Records which skills and plugins are installed in which project or computer in Jeff's Notion database Skill Installs (`scripts/skills-inventory.py`) |
 | tracking-tasks-with-backlog-md | reviewer-approved | repo | Tracks agent and human work as Markdown task files with Backlog.md |
 | using-obsidian-skills | reviewer-approved | repo | Installs kepano/obsidian-skills into a project or Obsidian vault and helps choose its skills |
-| using-rfp-responder | draft | repo | Installs and runs rfp-responder to tag RFP requirements, map proof points and estimate win rate for bid/no-bid |
+| using-rfp-responder | reviewer-approved | repo | Installs and runs rfp-responder to tag RFP requirements, map proof points and estimate win rate for bid/no-bid |
 | using-ui-ux-pro-max | reviewer-approved | repo | Installs and applies the UI UX Pro Max skill for AI design system generation (192 rules, 79 styles) |
 | vault-capture | verified | vault-operations | Captures a pasted link (X, Threads, Instagram, YouTube, GitHub, any page) into the vault |
 | vault-search | verified | vault-operations | Searches the vault (index, skill descriptions, pages) for tools, skills and notes |

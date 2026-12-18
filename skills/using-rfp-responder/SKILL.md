@@ -8,7 +8,11 @@ metadata:
   captured_at: "2026-12-18T01:48:32Z"
   engagement: "repo_stars=31381"
   origin_type: "repo"
-  vault_status: "draft"
+  vault_status: "reviewer-approved"
+  reviewed_at: "2026-12-18T08:52:09Z"
+  reviewed_by: "routine:skill-review"
+  review_hash: "f51c7a2399a649fcfbfd79d3b6234bf845bb3c498fe094983261205eb4ab3358"
+  review_report: "outputs/skill-reviews/2026-12-18-using-rfp-responder.md"
 ---
 
 # using-rfp-responder
