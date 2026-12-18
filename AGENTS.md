@@ -190,8 +190,8 @@ approved skill sends it back to `draft` and through review again. Captures may a
 Jeff approves or rejects draft notes and skills on a private claude.ai page, **Vault review** (artifact `6978c1ca-e1aa-4a3e-998a-e255ca964e4e`,
 source `scripts/review-page/index.html`, data `items.json` from `python3 scripts/review_queue.py build --out <file>`; since 2026-12-18).
 Approve = a note's `status: verified`, a skill's `vault_status: "verified"` (Jeff's own word, recorded by the page); reject = `deprecated` with a
-`deprecated_reason`. The page only records his choices, in its db collection `decisions`. When Jeff asks to apply them ("套用 vault review 決定"),
-a core session with the artifact tools: `db_list` that collection, keeps the entries whose `applied` is false, writes them to a file, runs
+`deprecated_reason`. The page only records his choices, in its db collection `decisions`. They are applied every day by `github-stars-sync`
+step 7c (Jeff, 2026-12-18), and at once when Jeff asks ("套用 vault review 決定"): a core session with the artifact tools: `db_list` that collection, keeps the entries whose `applied` is false, writes them to a file, runs
 `python3 scripts/review_queue.py apply <file>`, commits `wiki: review decisions, <a> approved, <r> rejected` and pushes to `main`, then marks each
 applied entry `{applied: true}` with `db_write` (merge, with its version), rebuilds `items.json` and republishes it with `publish_files`
 (`as: items.json`, nothing else), so the page drops what was decided and shows new captures. Never decide for him on the page.
