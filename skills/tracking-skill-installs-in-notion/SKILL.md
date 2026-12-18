@@ -4,11 +4,11 @@ description: "Records which agent skills and Claude Code plugins are installed i
 metadata:
   origin_type: "vault-operations"
   captured_at: "2026-11-09"
-  vault_status: "draft"
-  reviewed_at: "2026-11-11T07:50:23Z"
+  vault_status: "reviewer-approved"
+  reviewed_at: "2026-12-18T01:55:06Z"
   reviewed_by: "routine:skill-review"
-  review_hash: "06f74a6ecdedb522676af1d0f01650d9b97381677695482638a975a04b8d2b34"
-  review_report: "outputs/skill-reviews/2026-11-11-tracking-skill-installs-in-notion.md"
+  review_hash: "b53b3a2e2b2c2ab83b6f1dc0e71dbf6a382d75f32e0c6d60557edfa5134fbc8a"
+  review_report: "outputs/skill-reviews/2026-12-18-tracking-skill-installs-in-notion.md"
 ---
 
 # tracking-skill-installs-in-notion — one Notion database for every installed skill

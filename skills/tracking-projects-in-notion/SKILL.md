@@ -4,11 +4,11 @@ description: "Runs Jeff's cross-project Notion kanban under one board policy: mi
 metadata:
   origin_type: "vault-operations"
   captured_at: "2026-10-06"
-  vault_status: "draft"
-  reviewed_at: "2026-11-11T07:50:23Z"
+  vault_status: "reviewer-approved"
+  reviewed_at: "2026-12-18T01:55:06Z"
   reviewed_by: "routine:skill-review"
-  review_hash: "ab2c50858db5f26f519638493c1642c68af94b38ac97fe5abfdbf6c1c81034a0"
-  review_report: "outputs/skill-reviews/2026-11-11-tracking-projects-in-notion.md"
+  review_hash: "49efa45dfa040dccb78ae6178b02ffc4a2095ca555729b69e7192ac9a16506dd"
+  review_report: "outputs/skill-reviews/2026-12-18-tracking-projects-in-notion.md"
 ---
 
 # tracking-projects-in-notion — one Notion board for every project
