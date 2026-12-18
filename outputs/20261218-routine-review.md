@@ -43,10 +43,10 @@
 | 10 | Agent-team clean-up 卡要「睇 Routine transcript」 | 2026-12-18 讀咗 stars-sync、skill-review、hot-list、lint 各一次 run | 冇任何 Matt Pocock skill 自己啟動；嗰半張卡完成 |
 
 ### 要 Jeff 決定（handoff In flight 已更新）
-1. **Jev pilot 2a 停定減**：5 個星期 0 個改寫，每日約 40 次 call。建議：停咗佢（`routines/github-stars-sync.md` step 5b），或者改做每星期一次 / README 改過先問。2b（S1）建議 no-go。
+1. **Jev pilot 2a 停定減**（12-18 Jeff 決定：停，2b 唔做；已推上 `main`）：5 個星期 0 個改寫，每日約 40 次 call。建議：停咗佢（`routines/github-stars-sync.md` step 5b），或者改做每星期一次 / README 改過先問。2b（S1）建議 no-go。
 2. **`JINA_API_KEY`** 仲未加（W46–W50 每個 reader 都係 `jina` 唔係 `jina+key`；W46 Trendshift 被 Jina 拒）。Exa 嘅 credit 12-17 又用晒（402），所以 Jina 冇 key 嗰陣後備都冇。
 3. **Branch 清理**：約 60 條舊 branch（agent 嘅 proxy 唔俾刪）。有工作未入 `main` 嘅：`claude/jolly-maxwell-mcnof1`（10-24 decision-model test pack）、`claude/brave-albattani-9bsmqb`（11-09 檢討 + 7 張 Backlog 卡）、`claude/intelligent-einstein-231zgk`（11-09 caveman capture，大概已經俾 12-16 嘅 `skills/caveman` 取代）。要邊樣留、邊樣棄。
-4. **Projects HQ rollout**：`tracking-projects-in-notion` 自 11-11 被 reject，等 Jeff 揀規則。
+4. **Projects HQ rollout**：`tracking-projects-in-notion` 自 11-11 被 reject。12-18 Jeff 揀咗「先顯示 block、確認先寫」，已改好推上 `main`，等下一次 `skill-review` 再審。
 5. **積壓**：129 個 draft page、10 個 `needs_manual_text`：verify / deprecate，或者用 11-09 檢討第 5 點嘅自動規則。
 6. （可選）fxtwitter cap 40 每星期都唔夠；fxtwitter 免費，加到 60 可以多核實約 20 個 post。
 
@@ -58,3 +58,39 @@
 | Hot list 唔產出 skill | 仍然 0；W48–W50 理由：winner 本身已經有 skill，wrapper 只會重複 |
 | 積壓 | draft 94 → 129 |
 | Board 過時 | 本 repo 3 張卡 stale 32–33 日；成個 board violations 31 |
+
+## Branch 清理（2026-12-18，Jeff 話試刪）
+刪唔到：`git push --delete` 俾 proxy 拒（HTTP 403），GitHub REST API 嘅 DELETE 俾 auto-mode 權限檢查拒咗，所以冇刪任何 branch。
+
+**可以安全刪嘅 16 條**（內容全部已經喺 `main`；要還原：`git push origin <sha>:refs/heads/<branch>`）：
+
+| Branch | Tip |
+|---|---|
+| `claude/admiring-brown-c15ks3` | `339dd1fa0828` |
+| `claude/admiring-brown-nvyi7l` | `afca3a26715b` |
+| `claude/admiring-brown-qil43t` | `dacad6a4003c` |
+| `claude/admiring-brown-u3l27u` | `7a017f2e2173` |
+| `claude/clever-ride-3p8fn5` | `e1e76a86118f` |
+| `claude/clever-ride-3p8fn5-probe` | `03fc60a87820` |
+| `claude/eager-hamilton-ne6k3y` | `9364bdc60a23` |
+| `claude/funny-cori-2ugc7a` | `864ff153cb71` |
+| `claude/great-shannon-i9zmiv` | `f652afee0d22` |
+| `claude/keen-archimedes-3kbu24` | `9988f957f665` |
+| `claude/keen-archimedes-94efra` | `dd4944f7fd32` |
+| `claude/keen-archimedes-cgjdpn` | `e967caf4d7be` |
+| `claude/keen-archimedes-nxitax` | `42dc1803ecd6` |
+| `claude/keen-archimedes-q6jka7` | `f003a97aca62` |
+| `claude/projects-hq-auto-area` | `0cd71abba8d9` |
+| `ccr-051ce071-idc8zh` | `21002914c4cf` |
+
+`ccr-051ce071-idc8zh` 嘅 fix 已經 cherry-pick 咗落 `main`（`c2ca4e7`），淨低嘅差異只係舊版 `handoff.md` 同 `skills/README.md`。
+
+**暫時唔好刪**：
+- 約 45 條 2026-10-25 之前嘅舊 branch（`admiring-brown-*`、`modest-bardeen-*`、`keen-archimedes-qqqruk` 等）：`main` 嘅歷史喺 10-25 左右重寫過，呢啲 branch 同 `main` 冇共同祖先，入面嘅 `CLAUDE.md`、`routines/` 等係舊版本，大概全部過時，但自動比對證明唔到，要逐條睇或者 Jeff 一次過決定。
+- `hot-list/2026-W39` 至 `W43`：舊 hot list PR 嘅 branch（W43 已 merge），等 Jeff 確認先刪。
+- 下面三條有未入 `main` 嘅工作。
+
+**三條有未入 `main` 工作嘅 branch**：
+1. `claude/brave-albattani-9bsmqb`（2026-11-09）：上一份表現檢討 `outputs/20261109-vault-performance-review.md`，加 `outputs/20261109-proactive-skill-db-backlog.md`，入面有 7 張「主動推介 skill」卡嘅設計：按 project 配對推介 skill、外部 skill 目錄、登記 PC 上非 vault skill、記錄 skill 用量、自動清積壓、按需求搵 skill、修好 `model-tiering`（已喺 11-12 批咗）。純文件，冇改 code。
+2. `claude/jolly-maxwell-mcnof1`（2026-10-24）：決策模型對比測試包 `outputs/20261024-decision-model-test-pack/`，有 258 題（topical、in_scope、type/topic、same_item 四組），用嚟比較 Jev 1.13/1.14、Cloudflare Clef、Strands Decider 同一般 LLM，附 `pack.py` 同 prompt。純 `outputs/`，冇改 routine。
+3. `claude/intelligent-einstein-231zgk`（2026-11-09）：caveman 嘅 capture（`raw/` + `wiki/pages/`）同 draft skill `using-caveman-mode`。**已經被取代**：`main` 有 `wiki/stars/JuliusBrussee--caveman.md`（同一個 canonical_id，dedupe 會擋）、`skills/saving-tokens-with-caveman` 同 12-16 加嘅 `skills/caveman`。建議棄。
