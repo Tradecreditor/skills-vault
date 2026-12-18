@@ -271,3 +271,4 @@
 ## [2026-12-18] capture | rfp-responder: Shipley-method RFP/RFQ response skill | 20261218-rfp-responder
 ## [2026-12-18] review | tracking-projects-in-notion approved | outputs/skill-reviews/2026-12-18-tracking-projects-in-notion
 ## [2026-12-18] review | tracking-skill-installs-in-notion approved | outputs/skill-reviews/2026-12-18-tracking-skill-installs-in-notion
+## [2026-12-18] recapture | youraveragetechbro：Devin automations 簡化 AI coding loop | 20261016-youraveragetechbro-devin-automations

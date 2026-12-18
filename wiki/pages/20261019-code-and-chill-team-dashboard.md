@@ -33,3 +33,6 @@ needs_manual_text: true
 - Reader: Instagram embed endpoint (Jina was rate-limited), Supadata metadata; transcript unavailable.
 
 ## Related
+
+## Notes
+- 2026-12-18: Supadata transcript of the reel: "No speech was found in this video" (HTTP 206 transcript-unavailable), so the text exists only on screen; it stays needs_manual_text until someone pastes it.
