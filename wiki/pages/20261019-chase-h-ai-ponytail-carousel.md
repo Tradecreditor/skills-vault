@@ -2,7 +2,8 @@
 title: "chase.h.ai：Comment “ponytail” 輪播帖（只有 teaser）"
 slug: 20261019-chase-h-ai-ponytail-carousel
 type: post
-status: draft
+status: deprecated
+deprecated_reason: "content only in images/video, never readable by the vault readers (Jeff, 2026-12-18)"
 source_url: "https://www.instagram.com/p/DeqPvXDnPIH/"
 source_platform: instagram
 author: "chase.h.ai"

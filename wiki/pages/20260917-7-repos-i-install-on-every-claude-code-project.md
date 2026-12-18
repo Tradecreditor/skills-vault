@@ -2,7 +2,8 @@
 title: "7 repos I install on every Claude Code project（Gaurav carousel，清單未取得）"
 slug: 20260917-7-repos-i-install-on-every-claude-code-project
 type: post
-status: draft
+status: deprecated
+deprecated_reason: "content only in images/video, never readable by the vault readers (Jeff, 2026-12-18)"
 source_url: "https://www.instagram.com/p/DdY1o78mxiA/"
 source_platform: instagram
 author: "gauravbuild"

@@ -100,4 +100,5 @@
 - **Threads 驗證**：13 個 topic 用 `site:threads.com` 搜，10 個有結果（以前 0 個）。
 - **Jina key**：Jeff 唔加，之後唔再問。
 - **`needs_manual_text`**：Devin reel 用 Supadata 攞到逐字稿，10 → 9；code-and-chill reel 冇講嘢，要人手補；其餘 7 個係圖片 carousel、X 長文圖或者 YouTube（vault 規定唔用 Supadata），冇 no-login reader 攞到，要 Jeff 貼文字或者 deprecate。
-
+- **Deprecate（Jeff 揀）**：7 個內容只喺圖片／影片嘅 page 改做 `status: deprecated`，有 `deprecated_reason`，冇刪檔：7 repos carousel、chase.h.ai ponytail、okaashish、Claude Tips 6 prompts、code-and-chill、Kelly Tsai、等號。保留 2 個：loops-and-graphs X post（`raw/` 有成篇 quoted article，改做 `needs_manual_text: false`）同 Opus 5.5 showreel（價值係 X 上面嗰條 prompt 同工具清單）。`needs_manual_text` 9 → 1。`vault-lint` check 6 唔再計 deprecated。
+- **Draft page（約 126 個 > 30 日）**：64 個係 GitHub repo（42 個喺 `wiki/stars/`），其餘係 IG／Threads／X 帖同短片，主題多數係 agent-tooling（26）、video-gen（8）、repo-picks、model-comparison（各 5）。佢哋停喺 `draft` 唔係因為有問題，而係 vault 冇任何步驟會將 page 改做 `verified`。規則等 Jeff 揀。

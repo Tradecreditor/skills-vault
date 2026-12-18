@@ -2,7 +2,8 @@
 title: "okaashish: Claude skills link list (comment-bait teaser)"
 slug: 20261004-okaashish-claude-skills-links-teaser
 type: post
-status: draft
+status: deprecated
+deprecated_reason: "content only in images/video, never readable by the vault readers (Jeff, 2026-12-18)"
 source_url: "https://www.instagram.com/p/Dd9R75ej5jv/"
 source_platform: instagram
 author: "okaashish"

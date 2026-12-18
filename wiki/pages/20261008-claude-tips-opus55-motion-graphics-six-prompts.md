@@ -2,7 +2,8 @@
 title: "Claude Tips & Tricks：Opus 5.5 用代碼做 motion graphics 嘅 6 個 prompt"
 slug: 20261008-claude-tips-opus55-motion-graphics-six-prompts
 type: post
-status: draft
+status: deprecated
+deprecated_reason: "content only in images/video, never readable by the vault readers (Jeff, 2026-12-18)"
 source_url: "https://www.instagram.com/p/DeOuCSrDCj8/"
 source_platform: instagram
 author: "claudetipsandtricks"

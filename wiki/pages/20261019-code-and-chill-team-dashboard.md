@@ -2,7 +2,8 @@
 title: "Code & Chill：團隊專案管理 dashboard（只有標題）"
 slug: 20261019-code-and-chill-team-dashboard
 type: post
-status: draft
+status: deprecated
+deprecated_reason: "content only in images/video, never readable by the vault readers (Jeff, 2026-12-18)"
 source_url: "https://www.instagram.com/reel/Deoi1WhP83h/"
 source_platform: instagram
 author: "_code_and_chill_"

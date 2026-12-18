@@ -272,3 +272,10 @@
 ## [2026-12-18] review | tracking-projects-in-notion approved | outputs/skill-reviews/2026-12-18-tracking-projects-in-notion
 ## [2026-12-18] review | tracking-skill-installs-in-notion approved | outputs/skill-reviews/2026-12-18-tracking-skill-installs-in-notion
 ## [2026-12-18] recapture | youraveragetechbro：Devin automations 簡化 AI coding loop | 20261016-youraveragetechbro-devin-automations
+## [2026-12-18] deprecate | 7 repos I install on every Claude Code project（Gaurav carousel，清單未取得） | 20260917-7-repos-i-install-on-every-claude-code-project
+## [2026-12-18] deprecate | chase.h.ai：Comment “ponytail” 輪播帖（只有 teaser） | 20261019-chase-h-ai-ponytail-carousel
+## [2026-12-18] deprecate | okaashish: Claude skills link list (comment-bait teaser) | 20261004-okaashish-claude-skills-links-teaser
+## [2026-12-18] deprecate | Claude Tips & Tricks：Opus 5.5 用代碼做 motion graphics 嘅 6 個 prompt | 20261008-claude-tips-opus55-motion-graphics-six-prompts
+## [2026-12-18] deprecate | Code & Chill：團隊專案管理 dashboard（只有標題） | 20261019-code-and-chill-team-dashboard
+## [2026-12-18] deprecate | Kelly Tsai ft. Creao AI：多 AI Agent 架構點用、點判斷該唔該用 | 20261011-kelly-tsai-multi-agent-architecture-creao
+## [2026-12-18] deprecate | 等號 (denghao.0304) 圖片輪播帖（無 caption，只有 metadata） | 20261019-denghao-carousel-no-caption

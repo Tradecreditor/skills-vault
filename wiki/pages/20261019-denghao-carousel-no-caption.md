@@ -2,7 +2,8 @@
 title: "等號 (denghao.0304) 圖片輪播帖（無 caption，只有 metadata）"
 slug: 20261019-denghao-carousel-no-caption
 type: post
-status: draft
+status: deprecated
+deprecated_reason: "content only in images/video, never readable by the vault readers (Jeff, 2026-12-18)"
 source_url: "https://www.instagram.com/p/Deo4JZfEuI4/"
 source_platform: instagram
 author: "denghao.0304"

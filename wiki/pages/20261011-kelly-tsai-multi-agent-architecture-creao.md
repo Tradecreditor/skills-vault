@@ -2,7 +2,8 @@
 title: "Kelly Tsai ft. Creao AI：多 AI Agent 架構點用、點判斷該唔該用"
 slug: 20261011-kelly-tsai-multi-agent-architecture-creao
 type: video
-status: draft
+status: deprecated
+deprecated_reason: "content only in images/video, never readable by the vault readers (Jeff, 2026-12-18)"
 source_url: "https://www.youtube.com/watch?v=wDk6OVRLtPs"
 source_platform: youtube
 author: "Kelly Tsai"
