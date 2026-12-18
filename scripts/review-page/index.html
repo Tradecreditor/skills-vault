@@ -102,6 +102,7 @@ kbd{font-size:12px;border:1px solid var(--line);border-radius:4px;padding:0 4px}
  <span id="conn">連接緊儲存…</span>
  <span class="keys"><kbd>J</kbd>/<kbd>K</kbd> 上下 · <kbd>A</kbd> 批准 · <kbd>R</kbd> 拒絕 · <kbd>U</kbd> 撤回</span>
  <button id="copy" type="button">複製未套用嘅決定</button>
+ <button id="app" type="button" hidden>安裝做電腦 app</button>
  <span id="copied"></span>
 </footer>
 <script>
@@ -240,6 +241,7 @@ document.addEventListener('click', e => {
   else if (t.id === 'ok') decide('approve');
   else if (t.id === 'no') decide('reject');
   else if (t.id === 'undo') undo();
+  else if (t.id === 'app') appClick();
   else if (t.id === 'back') { document.body.classList.remove('open'); render(); }
   else if (t.id === 'copy') {
     const out = Object.entries(dec).filter(([, d]) => !d.applied).map(([id, d]) => ({id, ...d}));
@@ -260,6 +262,34 @@ document.addEventListener('keydown', e => {
 });
 addEventListener('claude:export', e => e.detail.setRows('#list', items.map(it => ({
   標題: it.title, 類別: it.group, 平台: it.platform, 收錄: it.captured, 決定: verdict(it) || '未決定', 備註: dec[it.id]?.note || '', 原文: it.url, 檔案: GH + it.path}))));
+
+let dk = null;
+function appButton(state){
+  const b = $('app');
+  const open = state === 'installed' && dk?.install?.open;
+  b.hidden = !(open || state === 'available');
+  b.textContent = open ? '打開電腦 app' : '安裝做電腦 app';
+  b.dataset.do = open ? 'open' : 'request';
+}
+function appClick(){
+  if (!dk?.install) return;
+  dk.install[$('app').dataset.do === 'open' ? 'open' : 'request']()
+    .then(r => r === 'installed' ? appButton('installed') : null, () => {});
+}
+function drawIcon(){
+  const c = document.createElement('canvas'); c.width = c.height = 256;
+  const g = c.getContext('2d');
+  g.fillStyle = '#1240e0'; g.beginPath(); g.roundRect(16, 16, 224, 224, 52); g.fill();
+  g.strokeStyle = '#ffffff'; g.lineWidth = 30; g.lineCap = 'round'; g.lineJoin = 'round';
+  g.beginPath(); g.moveTo(74, 132); g.lineTo(112, 172); g.lineTo(184, 88); g.stroke();
+  return c.toDataURL('image/png');
+}
+(async () => {
+  try { dk = await window.claude?.use?.('desktop'); } catch (e) { dk = null; }
+  if (!dk) return;
+  if (dk.window) { dk.app?.dock?.setIcon(drawIcon()).catch(() => {}); return; }
+  try { appButton(await dk.install.state()); } catch (e) {}
+})();
 
 const hot = window.claude?.hot;
 hot?.snapshot?.(() => ({ui, note: $('note')?.value || ''}));
