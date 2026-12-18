@@ -35,3 +35,6 @@ Modern Web Guidance 係 Google Chrome、Microsoft Edge、Mozilla Firefox 同 MDN
 - Reader: exa (web_fetch_exa on raw README; Jina needs a key and the GitHub proxy blocked direct API)
 
 ## Related
+
+- [[../../skills/modernizing-web-code-with-guidance/SKILL|skill: modernizing-web-code-with-guidance]] — 由呢個 repo 整理出嚟嘅 vault skill（2026-11-14 reviewer-approved）。
+- [[addyosmani--agent-skills|agent-skills]] — 同樣係 Chrome 團隊成員出品、教 coding agent 跟網頁工程規範嘅 skill 包。

@@ -4,13 +4,19 @@ Prompts for the five Claude Code cloud Routines. Each file has a `## Prompt (pas
 heading is the routine's prompt. The prompts point at files in this repo, so tuning thresholds or rules later means editing
 `wiki/hot-list/_config.yaml` or `CLAUDE.md`, never the routine itself.
 
+Live schedule, read with `list_triggers` on 2026-12-18: since 2026-12-06 every scheduled vault Routine carries a
+`CRON_TZ=Europe/London` prefix, so it follows London time through daylight saving (07:00 London = 07:00 UTC in winter,
+06:00 UTC in summer). The order still holds: stars-sync, then skill-review, then on Mondays hot-list, then lint (check 8
+reads the hot list). The HKT / CET crons further down are how they were first set up; when they and `list_triggers` disagree,
+`list_triggers` (or the next-run time in the UI) is the truth.
+
 | Routine | Trigger | Model | Writes |
 |---|---|---|---|
 | `capture-link` | API (fired by the Supabase `capture` function / iPhone Shortcut / Telegram) | Sonnet | pushes to `main` |
-| `github-stars-sync` | Schedule, daily 07:00 HKT | Sonnet (Haiku drops the READMEs and writes English one-liners; see the prompt file) | pushes to `main`; step 7 mirrors `handoff.md` In flight to the Notion board (`scripts/notion-sync.py`, needs `NOTION_TOKEN`) |
-| `weekly-hot-list` | Schedule, Monday 09:00 HKT | Opus | pushes to `main` (a PR from `hot-list/YYYY-Www` until 2026-10-30) |
-| `vault-lint` | Schedule, Monday 10:00 HKT | Sonnet | pushes report to `main`; PR if it proposes merges; check 9 audits the Projects HQ board (`scripts/notion-sync.py --audit`) |
-| `skill-review` | Schedule, daily 15:47 HKT (`47 7 * * *` UTC) | Opus | pushes to `main`: sets draft skills to `reviewer-approved` or leaves them `draft`, reports in `outputs/skill-reviews/` |
+| `github-stars-sync` | Schedule, daily 07:00 London (`CRON_TZ=Europe/London 0 7 * * *`) | Sonnet (Haiku drops the READMEs and writes English one-liners; see the prompt file) | pushes to `main`; step 7 mirrors `handoff.md` In flight to the Notion board (`scripts/notion-sync.py`, needs `NOTION_TOKEN`) |
+| `weekly-hot-list` | Schedule, Monday 09:00 London (`CRON_TZ=Europe/London 0 9 * * 1`) | Opus | pushes to `main` (a PR from `hot-list/YYYY-Www` until 2026-10-30) |
+| `vault-lint` | Schedule, Monday 10:00 London (`CRON_TZ=Europe/London 0 10 * * 1`) | Sonnet | pushes report to `main`; PR if it proposes merges; check 9 audits the Projects HQ board (`scripts/notion-sync.py --audit`) |
+| `skill-review` | Schedule, daily 08:47 London (`CRON_TZ=Europe/London 47 8 * * *`) | Opus | pushes to `main`: sets draft skills to `reviewer-approved` or leaves them `draft`, reports in `outputs/skill-reviews/` |
 
 ---
 
@@ -165,8 +171,8 @@ from the table above. `/schedule list` shows what you have, `/schedule update` e
 Same as Step 1, except **Select a trigger** → **Schedule**. Pick the nearest preset (daily / weekly, entered in your local
 time), then use `/schedule update` from a local session if you want the exact cron (table below).
 
-Timezones are the one thing that silently goes wrong here. A cron expression is always evaluated in UTC; there is no
-timezone picker for it. The web form's *presets* are different: they are entered in your browser's local timezone and
+Timezones are the one thing that silently goes wrong here. A bare cron expression is evaluated in UTC; prefix it with
+`CRON_TZ=<IANA zone> ` (as the live vault Routines do since 2026-12-06) to have it read in that zone, daylight saving included. The web form's *presets* are different: they are entered in your browser's local timezone and
 then frozen into a fixed UTC cron the moment you save, so they do not follow you when you travel — moving between HKT
 and CET shifts every routine by seven hours (six while Europe is on summer time) until you re-set it. A fixed UTC cron also does not observe daylight saving,
 so a European summer setting drifts an hour in late October — the table's CET column below is winter time, so in summer

@@ -42,3 +42,4 @@ WhisperX 係喺 OpenAI Whisper 基礎上,加入強制音位對齊(phoneme alignm
 
 - [[microsoft--markitdown|markitdown]] — 兩者都係將非文字資料(音訊/文件)轉做 LLM 友善格式嘅工具。
 - [[Panniantong--Agent-Reach|Agent-Reach]] — Agent-Reach 都有 youtube-transcript 呢類擷取字幕嘅能力，同 WhisperX 嘅轉錄思路相通。
+- [[joe2643--qwen3-asr-cantonese-hk|qwen3-asr-cantonese-hk]] — 專做香港廣東話嘅 ASR fine-tune，可以同 WhisperX 比較。

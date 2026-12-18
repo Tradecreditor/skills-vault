@@ -40,3 +40,5 @@ Jeff 嘅工作環境以香港廣東話為主，呢個模型係少數針對香港
 - Reader: raw.githubusercontent.com README + Jina Reader (GitHub API JSON)
 
 ## Related
+
+- [[m-bain--whisperX|whisperX]] — 另一個語音轉文字工具；呢個 repo 專門做廣東話。

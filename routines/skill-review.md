@@ -1,5 +1,5 @@
 # Routine: skill-review
-Trigger: Schedule, daily. Cron is evaluated in **UTC**: `47 7 * * *` = 15:47 HKT, after `github-stars-sync`. A web-form preset is read in your BROWSER's timezone instead; confirm against the next-run time shown after saving.
+Trigger: Schedule, daily. Live cron (2026-12-18): `CRON_TZ=Europe/London 47 8 * * *`, after `github-stars-sync`. A cron without a `CRON_TZ=` prefix is evaluated in **UTC**: `47 7 * * *` = 15:47 HKT, after `github-stars-sync`. A web-form preset is read in your BROWSER's timezone instead; confirm against the next-run time shown after saving.
 Model: **Opus** (its verdict is the only gate before other projects install a skill; `model-tiering` puts reviews on the expensive tier). Repo: Tradecreditor/skills-vault. Pushes to main. Instructions box: the stub from `routines/README.md` Step 4b with `<name>` = `skill-review`.
 
 ## Prompt (paste verbatim)

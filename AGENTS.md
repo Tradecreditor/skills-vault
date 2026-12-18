@@ -39,9 +39,9 @@ The repository is **public**, which is what makes the ruleset free and lets any 
 `npx skills add Tradecreditor/skills-vault` without a token. Public means readable, not writable: a stranger
 can fork and open a pull request, and nothing changes here until Jeff merges it.
 A `main-protection` ruleset on `main` restricts deletions, blocks force pushes and requires a pull request with
-1 approval. It is meant to require the `guard` check too, but as of 2026-09-26 its `required_status_checks` list is
-empty: a check only appears in the ruleset picker after it has run on one PR, so add `guard` there after the first
-machine-account PR; until then a red `guard` does not block a merge. Jeff bypasses the ruleset as repository admin,
+1 approval, and its `required_status_checks` list holds `guard` (checked with the GitHub API on 2026-12-18; it was empty
+until a check had run on one PR), so a red `guard` blocks a merge. Core pushes bypass it and print "Required status check
+"guard" is expected", which is normal. Jeff bypasses the ruleset as repository admin,
 so his own sessions and the cloud Routines keep pushing straight to `main`; the machine account does not, so its
 only route in is a PR.
 Approvals are set to 1 rather than 0 for one reason: at 0 the machine account could merge its own pull request,

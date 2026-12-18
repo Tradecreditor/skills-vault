@@ -41,3 +41,7 @@ Agent Skills 係 Addy Osmani 整理嘅一套「生產級工程技能」，目標
 - Reader: Jina Reader (GitHub API JSON) + raw.githubusercontent.com README
 
 ## Related
+
+- [[../pages/20261003-matt-pocock-skills-repo-agent-skills|Matt Pocock skills]] — 同類嘅工程流程 skill 包（spec、TDD、review），vault 已經裝咗佢嗰套。
+- [[vercel-labs--skills|skills]] — 安裝用嘅 `npx skills add` CLI。
+- [[GoogleChrome--modern-web-guidance|modern-web-guidance]] — 另一個教 agent 寫現代網頁嘅 skill 包。
