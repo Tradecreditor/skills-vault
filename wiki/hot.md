@@ -10,6 +10,8 @@
 你貼嘅 link 有兩個合資格：[[pages/20261003-matt-pocock-skills-repo-agent-skills|mattpocock/skills]]（一星期 +5,125 stars，heat 0.68）同 [[pages/20260918-obsidian-skills|obsidian-skills]]（+1,781，heat 0.47），都未入三甲；兩頁都加咗 Notes。
 
 ## 最近 20 項
+- 2026-12-18 · repo · [[stars/genspark-ai--genoffice|genspark-ai/genoffice — 開源 AI Office 套件，附 CLI 俾 coding agent 改 docx/xlsx/pptx]]
+- 2026-12-18 · repo · [[stars/NandhaKishorM--laya|NandhaKishorM/laya — 單次 forward pass 嘅校準決策引擎]]
 - 2026-12-18 · skill · [[pages/20261218-rfp-responder|alirezarezvani/rfp-responder — RFP 拆解、bid/no-bid 同勝算估算]]
 - 2026-12-14 · repo · [[pages/20261214-freehand-agent-harness-leaves-decisions-to-model|microsoft/FreeHand — 將決定交返俾模型嘅 coding agent harness]]
 - 2026-12-14 · repo · [[pages/20261214-jev-ultrafast-indexed-action-browser-agent|browser-use/jev-ultrafast — Jev 驅動嘅極速 browser agent]]

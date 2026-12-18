@@ -279,3 +279,5 @@
 ## [2026-12-18] deprecate | Code & Chill：團隊專案管理 dashboard（只有標題） | 20261019-code-and-chill-team-dashboard
 ## [2026-12-18] deprecate | Kelly Tsai ft. Creao AI：多 AI Agent 架構點用、點判斷該唔該用 | 20261011-kelly-tsai-multi-agent-architecture-creao
 ## [2026-12-18] deprecate | 等號 (denghao.0304) 圖片輪播帖（無 caption，只有 metadata） | 20261019-denghao-carousel-no-caption
+## [2026-12-18] star | genspark-ai/genoffice | stars/genspark-ai--genoffice
+## [2026-12-18] star | NandhaKishorM/laya | stars/NandhaKishorM--laya
