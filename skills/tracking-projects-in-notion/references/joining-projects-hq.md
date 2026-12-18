@@ -156,7 +156,7 @@ Find the page **Projects HQ** and its database **Project Status**. There is exac
 3. **No repo**: show Jeff the Area's open manual cards and ask which workstreams he wants on the board (title, Status, Owner,
    Next step, Priority and any deadline). Create only the cards that do not exist yet, with every required field (policy
    section 3), Last update today and Source `manual`. Never invent workstreams. If the project has a local folder, add
-   this block (policy section 1: a new project's session does this without asking) to the instruction file of every agent that works there (`CLAUDE.md` for Claude Code, `AGENTS.md` for Codex,
+   this block (policy section 1: show Jeff the exact block first and write it only after he confirms) to the instruction file of every agent that works there (`CLAUDE.md` for Claude Code, `AGENTS.md` for Codex,
    `GEMINI.md` for Gemini CLI), creating your own agent's file if it is missing:
 
    ```

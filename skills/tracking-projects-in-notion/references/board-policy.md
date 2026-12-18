@@ -22,9 +22,11 @@ on their own.
   "Projects HQ" block of its own (it has none, or the only block is inherited from a parent folder's file), the project is new:
   before other work, a session with the Notion connector adds its Area option (the restate-the-full-list procedure in the
   skill), adds its Board tab (`GROUP BY "Status"; FILTER "Area" = "<area>"`), moves the project's open manual cards from the
-  parent's Area to it, and writes the Projects HQ block naming the Area into that file. No separate ask to Jeff is needed; the
-  final message reports the new Area and tab. A sub-project with its own instruction file is its own Area. With no project
-  instruction file at all, ask Jeff once instead of creating one. Without the connector, say so and leave the step to the next
+  parent's Area to it, then shows Jeff the exact Projects HQ block naming the Area
+  that it would add to that file and writes it only after he confirms (Jeff, 2026-12-18: an agent's instruction file is never
+  changed unasked). The Area option, the Board tab and the card move need no separate ask; the final message reports them, and
+  says so when Jeff declined the block (then nothing is written to the file and the session does not ask again).
+  A sub-project with its own instruction file is its own Area. With no project instruction file at all, ask Jeff once instead of creating one. Without the connector, say so and leave the step to the next
   session that has it. A repo still needs its Source option and handoff table (the joining guide) before the sync runs.
 
 ## 2. Fields
