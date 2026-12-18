@@ -94,3 +94,10 @@
 1. `claude/brave-albattani-9bsmqb`（2026-11-09）：上一份表現檢討 `outputs/20261109-vault-performance-review.md`，加 `outputs/20261109-proactive-skill-db-backlog.md`，入面有 7 張「主動推介 skill」卡嘅設計：按 project 配對推介 skill、外部 skill 目錄、登記 PC 上非 vault skill、記錄 skill 用量、自動清積壓、按需求搵 skill、修好 `model-tiering`（已喺 11-12 批咗）。純文件，冇改 code。
 2. `claude/jolly-maxwell-mcnof1`（2026-10-24）：決策模型對比測試包 `outputs/20261024-decision-model-test-pack/`，有 258 題（topical、in_scope、type/topic、same_item 四組），用嚟比較 Jev 1.13/1.14、Cloudflare Clef、Strands Decider 同一般 LLM，附 `pack.py` 同 prompt。純 `outputs/`，冇改 routine。
 3. `claude/intelligent-einstein-231zgk`（2026-11-09）：caveman 嘅 capture（`raw/` + `wiki/pages/`）同 draft skill `using-caveman-mode`。**已經被取代**：`main` 有 `wiki/stars/JuliusBrussee--caveman.md`（同一個 canonical_id，dedupe 會擋）、`skills/saving-tokens-with-caveman` 同 12-16 加嘅 `skills/caveman`。建議棄。
+
+## 之後再做咗（2026-12-18）
+- **Skill review**：照 `routines/skill-review.md` 逐步行，`tracking-projects-in-notion` 同 `tracking-skill-installs-in-notion` 都 PASS，而家 0 個 draft skill。
+- **Threads 驗證**：13 個 topic 用 `site:threads.com` 搜，10 個有結果（以前 0 個）。
+- **Jina key**：Jeff 唔加，之後唔再問。
+- **`needs_manual_text`**：Devin reel 用 Supadata 攞到逐字稿，10 → 9；code-and-chill reel 冇講嘢，要人手補；其餘 7 個係圖片 carousel、X 長文圖或者 YouTube（vault 規定唔用 Supadata），冇 no-login reader 攞到，要 Jeff 貼文字或者 deprecate。
+
