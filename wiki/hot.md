@@ -10,6 +10,7 @@
 你貼嘅 link 有兩個合資格：[[pages/20261003-matt-pocock-skills-repo-agent-skills|mattpocock/skills]]（一星期 +5,125 stars，heat 0.68）同 [[pages/20260918-obsidian-skills|obsidian-skills]]（+1,781，heat 0.47），都未入三甲；兩頁都加咗 Notes。
 
 ## 最近 20 項
+- 2026-12-18 · skill · [[pages/20261218-rfp-responder|alirezarezvani/rfp-responder — RFP 拆解、bid/no-bid 同勝算估算]]
 - 2026-12-14 · repo · [[pages/20261214-freehand-agent-harness-leaves-decisions-to-model|microsoft/FreeHand — 將決定交返俾模型嘅 coding agent harness]]
 - 2026-12-14 · repo · [[pages/20261214-jev-ultrafast-indexed-action-browser-agent|browser-use/jev-ultrafast — Jev 驅動嘅極速 browser agent]]
 - 2026-12-14 · post · [[pages/20261214-unhobbling-agent-harnesses-claude-blog|Unhobbling agent harnesses — Anthropic 講 harness 反模式同審查指令]]
@@ -29,4 +30,3 @@
 - 2026-11-10 · repo · [[stars/JuliusBrussee--caveman|JuliusBrussee/caveman — agent 慳 token 工具組]]
 - 2026-11-10 · repo · [[stars/opensandbox-group--OpenSandbox|opensandbox-group/OpenSandbox — AI agent 沙盒執行環境]]
 - 2026-11-09 · repo · [[pages/20261109-craft-anything-rebuild-any-software-with-agents|storytold/craft-anything — 研究任何軟件再叫 agent 重建]]
-- 2026-11-09 · repo · [[pages/20261109-dsh-go-android-client-for-deepseek-harness|ccch1mneyyy/dsh-Go — DeepSeek Harness Android 客戶端]]

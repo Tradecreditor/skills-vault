@@ -268,3 +268,4 @@
 ## [2026-12-16] recapture | JuliusBrussee/caveman | stars/JuliusBrussee--caveman
 ## [2026-12-17] star | obsidianmd/obsidian-skills | pages/20260918-obsidian-skills
 ## [2026-12-17] review | caveman approved | outputs/skill-reviews/2026-12-17-caveman
+## [2026-12-18] capture | rfp-responder: Shipley-method RFP/RFQ response skill | 20261218-rfp-responder
