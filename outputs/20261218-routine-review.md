@@ -96,7 +96,7 @@
 3. `claude/intelligent-einstein-231zgk`（2026-11-09）：caveman 嘅 capture（`raw/` + `wiki/pages/`）同 draft skill `using-caveman-mode`。**已經被取代**：`main` 有 `wiki/stars/JuliusBrussee--caveman.md`（同一個 canonical_id，dedupe 會擋）、`skills/saving-tokens-with-caveman` 同 12-16 加嘅 `skills/caveman`。建議棄。
 
 ## 之後再做咗（2026-12-18）
-- **Skill review**：照 `routines/skill-review.md` 逐步行，`tracking-projects-in-notion` 同 `tracking-skill-installs-in-notion` 都 PASS，而家 0 個 draft skill。
+- **Skill review**：照 `routines/skill-review.md` 逐步行，`tracking-projects-in-notion` 同 `tracking-skill-installs-in-notion` 都 PASS。之後有個新 capture（`using-rfp-responder`）係 draft，等下一次 `skill-review`。
 - **Threads 驗證**：13 個 topic 用 `site:threads.com` 搜，10 個有結果（以前 0 個）。
 - **Jina key**：Jeff 唔加，之後唔再問。
 - **`needs_manual_text`**：Devin reel 用 Supadata 攞到逐字稿，10 → 9；code-and-chill reel 冇講嘢，要人手補；其餘 7 個係圖片 carousel、X 長文圖或者 YouTube（vault 規定唔用 Supadata），冇 no-login reader 攞到，要 Jeff 貼文字或者 deprecate。
