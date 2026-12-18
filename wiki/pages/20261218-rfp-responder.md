@@ -2,7 +2,7 @@
 title: "rfp-responder: Shipley-method RFP/RFQ response skill"
 slug: 20261218-rfp-responder
 type: skill
-status: draft
+status: verified
 source_url: "https://github.com/alirezarezvani/claude-skills/tree/main/commercial/skills/rfp-responder"
 source_platform: github
 author: "alirezarezvani"

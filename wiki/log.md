@@ -282,3 +282,6 @@
 ## [2026-12-18] star | genspark-ai/genoffice | stars/genspark-ai--genoffice
 ## [2026-12-18] star | NandhaKishorM/laya | stars/NandhaKishorM--laya
 ## [2026-12-18] review | using-rfp-responder approved | outputs/skill-reviews/2026-12-18-using-rfp-responder
+## [2026-12-18] review | rfp-responder: Shipley-method RFP/RFQ response skill verified by Jeff | 20261218-rfp-responder
+## [2026-12-18] review | laya verified by Jeff | NandhaKishorM--laya
+## [2026-12-18] deprecate | qwen3-asr-cantonese-hk | joe2643--qwen3-asr-cantonese-hk

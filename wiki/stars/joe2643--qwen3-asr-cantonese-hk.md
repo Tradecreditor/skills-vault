@@ -2,7 +2,8 @@
 title: "qwen3-asr-cantonese-hk"
 slug: joe2643--qwen3-asr-cantonese-hk
 type: repo
-status: draft
+status: deprecated
+deprecated_reason: "rejected by Jeff on the review page (2026-12-18)"
 source_url: "https://github.com/joe2643/qwen3-asr-cantonese-hk"
 source_platform: github
 author: "joe2643"

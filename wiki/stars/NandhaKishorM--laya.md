@@ -2,7 +2,7 @@
 title: "laya"
 slug: NandhaKishorM--laya
 type: repo
-status: draft
+status: verified
 source_url: "https://github.com/NandhaKishorM/laya"
 source_platform: github
 author: "NandhaKishorM"
