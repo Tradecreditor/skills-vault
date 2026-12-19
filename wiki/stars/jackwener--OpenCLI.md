@@ -2,7 +2,7 @@
 title: "OpenCLI"
 slug: jackwener--OpenCLI
 type: repo
-status: draft
+status: verified
 source_url: "https://github.com/jackwener/OpenCLI"
 source_platform: github
 author: "jackwener"

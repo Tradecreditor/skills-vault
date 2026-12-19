@@ -2,7 +2,7 @@
 title: "motion-design-skill"
 slug: LottieFiles--motion-design-skill
 type: repo
-status: draft
+status: verified
 source_url: "https://github.com/LottieFiles/motion-design-skill"
 source_platform: github
 author: "LottieFiles"

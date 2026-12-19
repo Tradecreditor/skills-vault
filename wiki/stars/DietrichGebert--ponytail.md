@@ -2,7 +2,7 @@
 title: "ponytail"
 slug: DietrichGebert--ponytail
 type: repo
-status: draft
+status: verified
 source_url: "https://github.com/DietrichGebert/ponytail"
 source_platform: github
 author: "DietrichGebert"

@@ -19,7 +19,7 @@ says which), `reviewer-approved` = passed the `skill-review` routine's audit, `v
 | auditing-agent-skills | reviewer-approved | vault-operations | Audits a skill folder for safety and quality and returns a PASS/FAIL verdict |
 | auditing-seo-with-crawlie | reviewer-approved | post | Runs crawlie, an open-source local SEO + GEO crawler with CLI and MCP server |
 | automating-browsers-with-playwright | reviewer-approved | repo | Connects an agent to a real browser via the Playwright MCP server |
-| caveman | reviewer-approved | repo | Makes agent replies terse: answer first, filler cut, every technical fact kept verbatim |
+| caveman | verified | repo | Makes agent replies terse: answer first, filler cut, every technical fact kept verbatim |
 | configuring-fable-advisor-jev-tree | reviewer-approved | post | Configures one Claude Code tree: Opus main session at high effort, Fable as /advisor, three Opus subagents, optional Jev judgment leaf through judging-with-jev |
 | delegating-to-codex | reviewer-approved | repo | Calls OpenAI Codex from inside Claude Code for a code review or a delegated task |
 | evaluating-llms-with-promptfoo | reviewer-approved | repo | Evaluates LLM prompts, agents and RAG pipelines with promptfoo, including red teaming |
@@ -37,7 +37,7 @@ says which), `reviewer-approved` = passed the `skill-review` routine's audit, `v
 | tracking-projects-in-notion | reviewer-approved | vault-operations | Runs Jeff's cross-project kanban in Notion under one board policy; mirrors handoff.md In flight rows and audits the board weekly |
 | tracking-skill-installs-in-notion | reviewer-approved | vault-operations | Records which skills and plugins are installed in which project or computer in Jeff's Notion database Skill Installs (`scripts/skills-inventory.py`) |
 | tracking-tasks-with-backlog-md | reviewer-approved | repo | Tracks agent and human work as Markdown task files with Backlog.md |
-| using-obsidian-skills | reviewer-approved | repo | Installs kepano/obsidian-skills into a project or Obsidian vault and helps choose its skills |
+| using-obsidian-skills | deprecated | repo | Installs kepano/obsidian-skills into a project or Obsidian vault and helps choose its skills |
 | using-rfp-responder | reviewer-approved | repo | Installs and runs rfp-responder to tag RFP requirements, map proof points and estimate win rate for bid/no-bid |
 | using-ui-ux-pro-max | reviewer-approved | repo | Installs and applies the UI UX Pro Max skill for AI design system generation (192 rules, 79 styles) |
 | vault-capture | verified | vault-operations | Captures a pasted link (X, Threads, Instagram, YouTube, GitHub, any page) into the vault |

@@ -2,7 +2,7 @@
 title: "gsap-skills"
 slug: greensock--gsap-skills
 type: repo
-status: draft
+status: verified
 source_url: "https://github.com/greensock/gsap-skills"
 source_platform: github
 author: "GreenSock"

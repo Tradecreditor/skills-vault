@@ -2,7 +2,7 @@
 title: "diagram-design"
 slug: cathrynlavery--diagram-design
 type: repo
-status: draft
+status: verified
 source_url: "https://github.com/cathrynlavery/diagram-design"
 source_platform: github
 author: "cathrynlavery"

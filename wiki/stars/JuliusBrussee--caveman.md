@@ -2,7 +2,8 @@
 title: "caveman"
 slug: JuliusBrussee--caveman
 type: repo
-status: draft
+status: deprecated
+deprecated_reason: "rejected by Jeff on the review page (2026-12-19)"
 source_url: "https://github.com/JuliusBrussee/caveman"
 source_platform: github
 author: "JuliusBrussee"

@@ -2,7 +2,7 @@
 title: "Frontend Slides: AI-Powered HTML Presentation Skill"
 slug: zarazhangrui--frontend-slides
 type: repo
-status: draft
+status: verified
 source_url: "https://github.com/zarazhangrui/frontend-slides"
 source_platform: github
 author: "zarazhangrui"

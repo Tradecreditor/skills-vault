@@ -2,7 +2,7 @@
 title: "markitdown"
 slug: microsoft--markitdown
 type: repo
-status: draft
+status: verified
 source_url: "https://github.com/microsoft/markitdown"
 source_platform: github
 author: "Microsoft"

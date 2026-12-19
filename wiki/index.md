@@ -7,17 +7,17 @@ One row per entry. Agents: read `hot.md` first, then this file, then the page yo
 | 20260904-jackywine-obsidian-2026 | article | 2026 我的 Obsidian 完整分享 | x | 2026-09-13 | verified | topic/knowledge-mgmt, obsidian, llm-wiki, knowledge-management, evergreen-notes, karpathy | x:tweet:2095750518941659567 |
 | 20260918-obsidian-skills | repo | obsidian-skills: Agent Skills for Obsidian | github | 2026-09-18 | verified | obsidian, agent-skills, llm-wiki, claude-code, knowledge-management | github:kepano/obsidian-skills |
 | 20260920-fast-jev-compaction | repo | fast-jev-compaction — verbatim Jev-scored compaction for Claude Code | github | 2026-09-20 | verified | hot-list, claude-code, claude-code-plugin, context-management, compaction, typescript, 2026-W38 | github:tamaratran/fast-jev-compaction |
-| LottieFiles--motion-design-skill | repo | motion-design-skill | github | 2026-09-19 | draft | agent-skills, animation, lottie, motion-design, ui | github:LottieFiles/motion-design-skill |
+| LottieFiles--motion-design-skill | repo | motion-design-skill | github | 2026-09-19 | verified | agent-skills, animation, lottie, motion-design, ui | github:LottieFiles/motion-design-skill |
 | Panniantong--Agent-Reach | repo | Agent-Reach | github | 2026-09-19 | draft | agent-infrastructure, ai-agent, ai-search, automation, bilibili, claude-code, cli, cursor, free-api, llm-tools, mcp, python, reddit-scraper, twitter-scraper, web-scraper, xiaohongshu, youtube-transcript | github:Panniantong/Agent-Reach |
-| cathrynlavery--diagram-design | repo | diagram-design | github | 2026-09-19 | draft | agent-skills, claude-code, codex, data-visualization, diagrams, drawio, mermaid, svg | github:cathrynlavery/diagram-design |
-| DietrichGebert--ponytail | repo | ponytail | github | 2026-09-19 | draft | agent-skills, ai-agents, claude, claude-code, claude-code-plugin, cursor-rules, developer-tools, llm, prompt-engineering, yagni | github:DietrichGebert/ponytail |
-| zarazhangrui--frontend-slides | repo | Frontend Slides: AI-Powered HTML Presentation Skill | github | 2026-09-20 | draft | agent-skills, claude-code, presentation, html, slides, pptx-converter | github:zarazhangrui/frontend-slides |
+| cathrynlavery--diagram-design | repo | diagram-design | github | 2026-09-19 | verified | agent-skills, claude-code, codex, data-visualization, diagrams, drawio, mermaid, svg | github:cathrynlavery/diagram-design |
+| DietrichGebert--ponytail | repo | ponytail | github | 2026-09-19 | verified | agent-skills, ai-agents, claude, claude-code, claude-code-plugin, cursor-rules, developer-tools, llm, prompt-engineering, yagni | github:DietrichGebert/ponytail |
+| zarazhangrui--frontend-slides | repo | Frontend Slides: AI-Powered HTML Presentation Skill | github | 2026-09-20 | verified | agent-skills, claude-code, presentation, html, slides, pptx-converter | github:zarazhangrui/frontend-slides |
 | motion-canvas--motion-canvas | repo | Motion Canvas: Visualize Your Ideas With Code | github | 2026-09-20 | draft | animation, presentation, visualization, typescript, video-generation | github:motion-canvas/motion-canvas |
 | slidevjs--slidev | repo | Slidev: Presentation Slides for Developers | github | 2026-09-20 | draft | markdown, presentation, slides, vite, vue, developer-tools | github:slidevjs/slidev |
 | ScrapeGraphAI--Scrapegraph-ai | repo | Scrapegraph-ai | github | 2026-09-19 | draft | ai-crawler, ai-scraping, ai-search, crawler, data-extraction, firecrawl-alternative, large-language-model, llm, markdown, rag, scraping, scraping-python, web-crawler, web-crawlers, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping | github:ScrapeGraphAI/Scrapegraph-ai |
-| m-bain--whisperX | repo | whisperX | github | 2026-09-19 | draft | asr, speech, speech-recognition, speech-to-text, whisper | github:m-bain/whisperX |
-| lewislulu--html-ppt-skill | repo | html-ppt-skill | github | 2026-09-19 | draft | agent-skills, presentation, slides, html, css, javascript | github:lewislulu/html-ppt-skill |
-| jackwener--OpenCLI | repo | OpenCLI | github | 2026-09-19 | draft | ai-agent, ai-agents, ai-tools, browser-automation, browser-use, cli, playwright | github:jackwener/OpenCLI |
+| m-bain--whisperX | repo | whisperX | github | 2026-09-19 | deprecated | asr, speech, speech-recognition, speech-to-text, whisper | github:m-bain/whisperX |
+| lewislulu--html-ppt-skill | repo | html-ppt-skill | github | 2026-09-19 | verified | agent-skills, presentation, slides, html, css, javascript | github:lewislulu/html-ppt-skill |
+| jackwener--OpenCLI | repo | OpenCLI | github | 2026-09-19 | verified | ai-agent, ai-agents, ai-tools, browser-automation, browser-use, cli, playwright | github:jackwener/OpenCLI |
 | googleanalytics--google-analytics-mcp | repo | google-analytics-mcp | github | 2026-09-19 | draft | mcp, google-analytics, analytics, python | github:googleanalytics/google-analytics-mcp |
 | hakimel--reveal.js | repo | reveal.js | github | 2026-09-20 | draft | presentation, slides, slideshow, html | github:hakimel/reveal.js |
 | assafelovic--gpt-researcher | repo | gpt-researcher | github | 2026-09-20 | draft | agent, ai, automation, deepresearch, llms, mcp, research | github:assafelovic/gpt-researcher |
@@ -27,7 +27,7 @@ One row per entry. Agents: read `hot.md` first, then this file, then the page yo
 | hugohe3--ppt-master | repo | ppt-master | github | 2026-09-20 | draft | powerpoint, ai-agent, presentation, pptx, office | github:hugohe3/ppt-master |
 | vercel-labs--skills | repo | skills | github | 2026-09-20 | draft | agent-skills, agents, tools | github:vercel-labs/skills |
 | Leonxlnx--taste-skill | repo | taste-skill | github | 2026-09-20 | draft | agent-skill, claude-code, codex, design, vibecoding, ai | github:Leonxlnx/taste-skill |
-| greensock--gsap-skills | repo | gsap-skills | github | 2026-09-20 | draft | animation, gsap, agent-skill, agent-skills | github:greensock/gsap-skills |
+| greensock--gsap-skills | repo | gsap-skills | github | 2026-09-20 | verified | animation, gsap, agent-skill, agent-skills | github:greensock/gsap-skills |
 | NousResearch--hermes-agent-self-evolution | repo | hermes-agent-self-evolution | github | 2026-09-20 | draft | hermes, agent, ai, dspy, gepa, self-improvement | github:NousResearch/hermes-agent-self-evolution |
 | nolangz--pixel2motion | repo | pixel2motion | github | 2026-09-20 | draft | logo-animation, svg-animation, ai-design-tools, motion-design, claude-skill | github:nolangz/pixel2motion |
 | OWASP--secure-coding-practices-quick-reference-guide | repo | secure-coding-practices-quick-reference-guide | github | 2026-09-20 | draft | coding, owasp, security | github:OWASP/secure-coding-practices-quick-reference-guide |
@@ -35,7 +35,7 @@ One row per entry. Agents: read `hot.md` first, then this file, then the page yo
 | calcom--cal.diy | repo | cal.diy | github | 2026-09-20 | draft | next-auth, nextjs, open-source, postgresql, prisma, t3-stack, tailwindcss, trpc, turborepo, typescript, zod | github:calcom/cal.diy |
 | upstash--context7 | repo | context7 | github | 2026-09-20 | draft | llm, mcp, mcp-server, vibe-coding | github:upstash/context7 |
 | MadsLorentzen--ai-job-search | repo | ai-job-search | github | 2026-09-20 | draft | ai, ai-agents, career, claude-code, cover-letter, cv, interview-preparation, job-application, job-hunting, job-search, latex, resume | github:MadsLorentzen/ai-job-search |
-| microsoft--markitdown | repo | markitdown | github | 2026-09-20 | draft | autogen, autogen-extension, langchain, markdown, microsoft-office, openai, pdf | github:microsoft/markitdown |
+| microsoft--markitdown | repo | markitdown | github | 2026-09-20 | verified | autogen, autogen-extension, langchain, markdown, microsoft-office, openai, pdf | github:microsoft/markitdown |
 | THU-MAIC--OpenMAIC | repo | OpenMAIC | github | 2026-09-21 | draft | ai, ai-agents, education, multi-agent | github:THU-MAIC/OpenMAIC |
 | Forget-C--Jellyfish | repo | Jellyfish | github | 2026-09-21 | draft | ai, short-drama, video-generation | github:Forget-C/Jellyfish |
 | microsoft--playwright-mcp | repo | playwright-mcp | github | 2026-09-21 | draft | mcp, playwright, browser-automation | github:microsoft/playwright-mcp |
@@ -119,7 +119,7 @@ One row per entry. Agents: read `hot.md` first, then this file, then the page yo
 | 20261019-code-and-chill-team-dashboard | post | Code & Chill：團隊專案管理 dashboard（只有標題） | instagram | 2026-10-19 | deprecated | topic/agent-tooling, instagram, dashboard, frontend, ui-demo | instagram:Deoi1WhP83h |
 | 20261019-denghao-carousel-no-caption | post | 等號 (denghao.0304) 圖片輪播帖（無 caption） | instagram | 2026-10-19 | deprecated | topic/ai-news, instagram, carousel | instagram:Deo4JZfEuI4 |
 | 20261019-sebastianhardy-improve-system-claude-history | post | sebastianhardy_：用 /improve-system 分析 Claude 對話紀錄，自動改進 | instagram | 2026-10-19 | draft | topic/agent-tooling, instagram, claude-code, session-history, skill-generation | instagram:Deh3cvbxFnv |
-| 20261020-princegupta-harness2-self-improving-agents | post | Prince Gupta：Google 開源 Harness²，agent 自我升級 harness | instagram | 2026-10-20 | draft | topic/agent-tooling, instagram, harness2, google-research, self-improving-agents | instagram:DepnbyJsLYK |
+| 20261020-princegupta-harness2-self-improving-agents | post | Prince Gupta：Google 開源 Harness²，agent 自我升級 harness | instagram | 2026-10-20 | verified | topic/agent-tooling, instagram, harness2, google-research, self-improving-agents | instagram:DepnbyJsLYK |
 | 20261021-snapai-three-tools-take-over-seo | post | snapai.io：三個工具接管 SEO（GSC MCP、mktg-seo-audit、mktg-ai-seo） | instagram | 2026-10-21 | draft | topic/seo-geo, seo, aeo, geo, mcp, agent-skills | instagram:DewsQQSJj1k |
 | 20261023-autobrandhk-pstack-lauren-tan-coding-skills | post | AutoBrand.HK：pstack — Lauren Tan 嘅 coding skills 套件 | instagram | 2026-10-23 | draft | topic/agent-tooling, instagram, pstack, coding-skills, verification, tdd | instagram:DerbKjMILF8 |
 | peach-mitao--peach | repo | peach | github | 2026-10-24 | draft | local-first, media-library, self-hosted, python, react, video-player | github:peach-mitao/peach |
@@ -137,7 +137,7 @@ One row per entry. Agents: read `hot.md` first, then this file, then the page yo
 | 20261109-craft-anything-rebuild-any-software-with-agents | repo | storytold/craft-anything — Craft Anything: study any website, app or game, then have a coding agent rebuild it | github | 2026-11-09 | draft | hot-list, 2026-W45, coding-agents, mcp-server, reverse-engineering, claude-code, rust, clean-room, app-cloning | github:storytold/craft-anything |
 | 20261109-dsh-go-android-client-for-deepseek-harness | repo | ccch1mneyyy/dsh-Go — DSH Go: Android client that runs DeepSeek Harness on the phone or drives it remotely | github | 2026-11-09 | draft | hot-list, 2026-W45, coding-agents, agent-harness, deepseek, dsh, android, mobile, phone-control, flutter | github:ccch1mneyyy/dsh-Go |
 | 20261109-anthropic-components-of-agent-memory-dreaming | post | Anthropic: The components of agent memory, and how dreaming lets Claude organize and correct it | x | 2026-11-09 | draft | topic/knowledge-mgmt, hot-list, 2026-W45, agent-memory, dreaming, llm-wiki, claude, managed-agents, anthropic | x:tweet:2118814753154064501 |
-| JuliusBrussee--caveman | repo | caveman | github | 2026-11-10 | draft | claude-code, skill, tokens, prompt-engineering, llm | github:JuliusBrussee/caveman |
+| JuliusBrussee--caveman | repo | caveman | github | 2026-11-10 | deprecated | claude-code, skill, tokens, prompt-engineering, llm | github:JuliusBrussee/caveman |
 | opensandbox-group--OpenSandbox | repo | OpenSandbox | github | 2026-11-10 | draft | sandbox, ai-agent, ai-infra, kubernetes, aaif | github:opensandbox-group/OpenSandbox |
 | addyosmani--agent-skills | repo | agent-skills | github | 2026-11-11 | draft | agent-skills, claude-code, codex, cursor, antigravity, skills | github:addyosmani/agent-skills |
 | GoogleChrome--modern-web-guidance | repo | modern-web-guidance | github | 2026-11-14 | draft | agent-skills, web-platform, css, accessibility, chrome | github:GoogleChrome/modern-web-guidance |

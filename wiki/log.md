@@ -285,3 +285,16 @@
 ## [2026-12-18] review | rfp-responder: Shipley-method RFP/RFQ response skill verified by Jeff | 20261218-rfp-responder
 ## [2026-12-18] review | laya verified by Jeff | NandhaKishorM--laya
 ## [2026-12-18] deprecate | qwen3-asr-cantonese-hk | joe2643--qwen3-asr-cantonese-hk
+## [2026-12-19] review | Prince Gupta：Google 開源 Harness²，agent 自我升級 harness verified by Jeff | 20261020-princegupta-harness2-self-improving-agents
+## [2026-12-19] review | caveman verified by Jeff | skills/caveman
+## [2026-12-19] deprecate | using-obsidian-skills | skills/using-obsidian-skills
+## [2026-12-19] review | ponytail verified by Jeff | DietrichGebert--ponytail
+## [2026-12-19] deprecate | caveman | JuliusBrussee--caveman
+## [2026-12-19] review | motion-design-skill verified by Jeff | LottieFiles--motion-design-skill
+## [2026-12-19] review | diagram-design verified by Jeff | cathrynlavery--diagram-design
+## [2026-12-19] review | gsap-skills verified by Jeff | greensock--gsap-skills
+## [2026-12-19] review | OpenCLI verified by Jeff | jackwener--OpenCLI
+## [2026-12-19] review | html-ppt-skill verified by Jeff | lewislulu--html-ppt-skill
+## [2026-12-19] deprecate | whisperX | m-bain--whisperX
+## [2026-12-19] review | markitdown verified by Jeff | microsoft--markitdown
+## [2026-12-19] review | Frontend Slides: AI-Powered HTML Presentation Skill verified by Jeff | zarazhangrui--frontend-slides

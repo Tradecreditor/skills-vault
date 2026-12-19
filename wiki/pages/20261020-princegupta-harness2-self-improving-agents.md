@@ -2,7 +2,7 @@
 title: "Prince Gupta：Google 開源 Harness²，agent 自我升級 harness"
 slug: 20261020-princegupta-harness2-self-improving-agents
 type: post
-status: draft
+status: verified
 source_url: "https://www.instagram.com/reel/DepnbyJsLYK/"
 source_platform: instagram
 author: "princegupta.ai"

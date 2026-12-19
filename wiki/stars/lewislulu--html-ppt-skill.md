@@ -2,7 +2,7 @@
 title: "html-ppt-skill"
 slug: lewislulu--html-ppt-skill
 type: repo
-status: draft
+status: verified
 source_url: "https://github.com/lewislulu/html-ppt-skill"
 source_platform: github
 author: "lewislulu"

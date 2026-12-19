@@ -2,7 +2,8 @@
 title: "whisperX"
 slug: m-bain--whisperX
 type: repo
-status: draft
+status: deprecated
+deprecated_reason: "rejected by Jeff on the review page (2026-12-19)"
 source_url: "https://github.com/m-bain/whisperX"
 source_platform: github
 author: "m-bain"
