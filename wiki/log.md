@@ -298,3 +298,6 @@
 ## [2026-12-19] deprecate | whisperX | m-bain--whisperX
 ## [2026-12-19] review | markitdown verified by Jeff | microsoft--markitdown
 ## [2026-12-19] review | Frontend Slides: AI-Powered HTML Presentation Skill verified by Jeff | zarazhangrui--frontend-slides
+## [2026-12-21] review | delegating-to-codex verified by Jeff | skills/delegating-to-codex
+## [2026-12-21] review | model-tiering verified by Jeff | skills/model-tiering
+## [2026-12-21] review | using-ui-ux-pro-max verified by Jeff | skills/using-ui-ux-pro-max

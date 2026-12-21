@@ -21,13 +21,13 @@ says which), `reviewer-approved` = passed the `skill-review` routine's audit, `v
 | automating-browsers-with-playwright | reviewer-approved | repo | Connects an agent to a real browser via the Playwright MCP server |
 | caveman | verified | repo | Makes agent replies terse: answer first, filler cut, every technical fact kept verbatim |
 | configuring-fable-advisor-jev-tree | reviewer-approved | post | Configures one Claude Code tree: Opus main session at high effort, Fable as /advisor, three Opus subagents, optional Jev judgment leaf through judging-with-jev |
-| delegating-to-codex | reviewer-approved | repo | Calls OpenAI Codex from inside Claude Code for a code review or a delegated task |
+| delegating-to-codex | verified | repo | Calls OpenAI Codex from inside Claude Code for a code review or a delegated task |
 | evaluating-llms-with-promptfoo | reviewer-approved | repo | Evaluates LLM prompts, agents and RAG pipelines with promptfoo, including red teaming |
 | judging-with-jev | reviewer-approved | vault-operations | Asks TypeSafe's Jev typed yes/no, choice or score questions to classify, gate or dedupe |
 | keeping-handoff-docs | reviewer-approved | vault-operations | Keeps one handoff.md per project: read it first, update it before a session that changed state ends |
 | making-product-videos | reviewer-approved | repo | Creates cinematic product demo videos using Video Shotcraft (Remotion + Agent Skill) |
 | modernizing-web-code-with-guidance | reviewer-approved | repo | Steers coding agents toward modern web platform APIs with the Modern Web Guidance CLI (search, retrieve, legacy-scan) |
-| model-tiering | reviewer-approved | vault-operations | Picks the model tier and effort level: expensive models advise and review, Sonnet executes |
+| model-tiering | verified | vault-operations | Picks the model tier and effort level: expensive models advise and review, Sonnet executes |
 | providing-design-references | reviewer-approved | post | Provides Claude with visual design references so it can match real layouts and UI decisions |
 | researching-competitor-landing-pages | reviewer-approved | post | Compares competitor landing pages on five fields with a ready agent prompt |
 | saving-tokens-with-caveman | reviewer-approved | repo | Installs and uses caveman to cut agent token use (short replies, compressed tool output) |
@@ -39,7 +39,7 @@ says which), `reviewer-approved` = passed the `skill-review` routine's audit, `v
 | tracking-tasks-with-backlog-md | reviewer-approved | repo | Tracks agent and human work as Markdown task files with Backlog.md |
 | using-obsidian-skills | deprecated | repo | Installs kepano/obsidian-skills into a project or Obsidian vault and helps choose its skills |
 | using-rfp-responder | reviewer-approved | repo | Installs and runs rfp-responder to tag RFP requirements, map proof points and estimate win rate for bid/no-bid |
-| using-ui-ux-pro-max | reviewer-approved | repo | Installs and applies the UI UX Pro Max skill for AI design system generation (192 rules, 79 styles) |
+| using-ui-ux-pro-max | verified | repo | Installs and applies the UI UX Pro Max skill for AI design system generation (192 rules, 79 styles) |
 | vault-capture | verified | vault-operations | Captures a pasted link (X, Threads, Instagram, YouTube, GitHub, any page) into the vault |
 | vault-search | verified | vault-operations | Searches the vault (index, skill descriptions, pages) for tools, skills and notes |
 

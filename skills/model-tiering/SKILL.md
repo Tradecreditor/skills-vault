@@ -4,7 +4,7 @@ description: "Picks the Claude model tier and effort level for a task: expensive
 metadata:
   origin_type: "vault-operations"
   captured_at: "2026-09-26"
-  vault_status: "reviewer-approved"
+  vault_status: "verified"
   reviewed_at: "2026-11-12T07:51:49Z"
   reviewed_by: "routine:skill-review"
   review_hash: "d49c630788a67befcfca6099f74554dafb7711098013ac1719026875eec48571"
