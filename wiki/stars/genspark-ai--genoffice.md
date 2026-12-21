@@ -38,3 +38,6 @@ Jeff 平時要處理報價、發票同簡報，而 GenOffice 令 coding agent �
 - URL: https://github.com/genspark-ai/genoffice
 - Created: 2026-07-31
 - Reader: raw.githubusercontent.com README + Jina Reader (GitHub API JSON)
+
+## Related
+

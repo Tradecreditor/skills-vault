@@ -305,3 +305,4 @@
 ## [2026-12-21] capture | walidboulanouar/freefall — open-source voice and screen agent | 20261221-freefall-open-source-voice-screen-agent
 ## [2026-12-21] capture | heygen-com/hyperframes — open-source HTML-to-video framework and AI video editor | 20261221-hyperframes-open-source-ai-video-editor
 ## [2026-12-21] hot-list | 2026-W51 | hot-list/2026-W51
+## [2026-12-21] lint | 2026-W52 | outputs/health/2026-W52
