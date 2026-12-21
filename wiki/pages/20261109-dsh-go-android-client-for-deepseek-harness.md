@@ -48,3 +48,4 @@ DSH Go 係社群開發、非官方嘅 DeepSeek Harness（dsh）Android 客戶端
 
 ## Notes
 - also trending 2026-W50 (52,669 stars on 2026-12-14, +12,795 since 2026-12-07; GitHub search API; dedupe "update" entry, gain >= 10,000) — [[hot-list/2026-W50]]
+- also trending 2026-W51 (67,950 stars on 2026-12-21, +15,281 since 2026-12-14; GitHub search API; dedupe "update" entry, gain >= 10,000) — [[hot-list/2026-W51]]
